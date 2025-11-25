@@ -1,1 +1,1 @@
-Ce site a été codé dans le cadre d'une UE d'informatique suivie à l'UTBM (bases de donnée). Le projet n'est peut être plus fonctionnel avec les mises à jour et les nouvelles versions mais on peut se faire une bonne idée du projet.
+Ce site a été codé dans le cadre d'une UE d'informatique suivie à l'UTBM (bases de donnée). Le projet n'est peut être plus fonctionnel selon les environnements ou les configurations, mais on peut se faire une bonne idée du projet avec le rapport.
